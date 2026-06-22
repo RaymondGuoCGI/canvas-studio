@@ -1,6 +1,6 @@
 {
   "name": "canvas-studio",
-  "version": "0.1.0",
+  "version": "0.1.0+codex.20260622014948",
   "description": "A local infinite canvas studio for Codex, powered by tldraw and tuned for fast launch, precise AI image frames, and visual iteration.",
   "author": {
     "name": "ZHONG XIN",
