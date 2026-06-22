@@ -1,0 +1,7 @@
+interface:
+  display_name: "Canvas Studio Image Gen"
+  short_description: "Generate an image into a selected Canvas Studio AI holder"
+  default_prompt: "Use $canvas-studio:canvas-studio-image-gen to generate an image into the selected Canvas Studio AI image holder."
+
+policy:
+  allow_implicit_invocation: true

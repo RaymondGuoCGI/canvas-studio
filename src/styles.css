@@ -1,0 +1,208 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  overflow: hidden;
+  background: #f7f5ef;
+  color: #1f2430;
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+.cowart-canvas {
+  position: fixed;
+  inset: 0;
+  min-width: 0;
+  min-height: 0;
+}
+
+.cowart-status {
+  display: grid;
+  width: 100%;
+  height: 100%;
+  place-items: center;
+  color: #4a5568;
+}
+
+.cowart-toolbar-divider {
+  align-self: center;
+  flex: 0 0 auto;
+  width: 1px;
+  height: 22px;
+  margin: 0 4px;
+  pointer-events: none;
+  background: #d1d5db;
+  border-radius: 1px;
+}
+
+.tlui-button__tool.cowart-annotation-toolbar-button {
+  display: inline-flex;
+  width: auto;
+  min-width: 76px;
+  padding: 0 12px;
+  gap: 6px;
+  align-items: center;
+  justify-content: center;
+}
+
+.tlui-button__tool.cowart-annotation-toolbar-button::after {
+  inset: 4px;
+}
+
+.tlui-main-toolbar__overflow-content .cowart-annotation-toolbar-button {
+  display: none;
+}
+
+.cowart-annotation-toolbar-label {
+  position: relative;
+  z-index: 1;
+  flex: 0 0 auto;
+  color: currentColor;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1;
+  white-space: nowrap;
+  user-select: none;
+}
+
+.cowart-annotation-tool-icon {
+  display: grid;
+  flex: 0 0 auto;
+  position: relative;
+  z-index: 1;
+  width: 18px;
+  height: 18px;
+  place-items: center;
+  color: currentColor;
+}
+
+.cowart-annotation-tool-icon svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.canvas-studio-size-panel {
+  position: fixed;
+  top: 12px;
+  left: 50%;
+  z-index: 200;
+  display: flex;
+  max-width: calc(100vw - 24px);
+  min-height: 40px;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 8px;
+  color: #20242c;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid rgba(31, 36, 48, 0.12);
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(31, 36, 48, 0.12);
+  pointer-events: auto;
+  transform: translateX(-50%);
+}
+
+.canvas-studio-size-panel__title {
+  flex: 0 0 auto;
+  color: #4b5563;
+  font-size: 12px;
+  font-weight: 650;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.canvas-studio-size-field {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 4px;
+  color: #6b7280;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.canvas-studio-size-field input {
+  width: 68px;
+  height: 28px;
+  padding: 0 7px;
+  color: #111827;
+  font: inherit;
+  font-size: 12px;
+  background: #f9fafb;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  outline: none;
+}
+
+.canvas-studio-size-field input:focus {
+  background: #ffffff;
+  border-color: #0ea5e9;
+  box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.16);
+}
+
+.canvas-studio-icon-button,
+.canvas-studio-preset-button {
+  flex: 0 0 auto;
+  height: 28px;
+  padding: 0 8px;
+  color: #1f2937;
+  font-size: 12px;
+  font-weight: 650;
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.canvas-studio-icon-button[aria-pressed="true"] {
+  color: #0369a1;
+  background: #e0f2fe;
+  border-color: #7dd3fc;
+}
+
+.canvas-studio-preset-button:hover,
+.canvas-studio-icon-button:hover {
+  background: #f3f4f6;
+}
+
+.canvas-studio-sync-toggle {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 5px;
+  color: #374151;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.canvas-studio-sync-toggle input {
+  width: 14px;
+  height: 14px;
+  margin: 0;
+  accent-color: #0ea5e9;
+}
+
+@media (max-width: 720px) {
+  .canvas-studio-size-panel {
+    top: 8px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .canvas-studio-size-panel__title {
+    width: 100%;
+    text-align: center;
+  }
+}

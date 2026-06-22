@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "canvas_studio_mcp": {
+      "command": "bash",
+      "args": [
+        "./scripts/start-mcp.sh"
+      ],
+      "cwd": "."
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "name": "canvas-studio",
+  "version": "0.1.0",
+  "description": "A local infinite canvas studio for Codex, powered by tldraw and tuned for fast launch, precise AI image frames, and visual iteration.",
+  "author": {
+    "name": "ZHONG XIN",
+    "email": "zhongxin123456@gmail.com",
+    "url": "https://www.jiqiren.ai"
+  },
+  "homepage": "https://www.jiqiren.ai",
+  "keywords": [
+    "canvas",
+    "tldraw",
+    "whiteboard",
+    "image-generation",
+    "visual-collaboration"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Canvas Studio",
+    "shortDescription": "Open a local infinite canvas with precise AI image frames.",
+    "longDescription": "Canvas Studio brings a tldraw-powered infinite canvas into Codex for visual planning and creative iteration. Open a local project canvas, sketch ideas, place AI image holders, adjust frame dimensions precisely, generate images into selected slots, and turn annotated screenshots into revised image outputs while keeping canvas data in the user's project workspace.",
+    "developerName": "ZHONG XIN",
+    "category": "Productivity",
+    "websiteURL": "https://www.jiqiren.ai",
+    "brandColor": "#25BFEF",
+    "logo": "./assets/app-icon.png",
+    "composerIcon": "./assets/app-icon.png",
+    "capabilities": [
+      "Interactive infinite canvas",
+      "Local web service",
+      "Precise frame sizing",
+      "AI image generation",
+      "Annotation-driven editing",
+      "Project-local persistence"
+    ],
+    "defaultPrompt": [
+      "Open Canvas Studio for this project.",
+      "Set the selected Canvas Studio AI image frame to 640 by 440.",
+      "Generate a new image into the selected Canvas Studio AI frame."
+    ]
+  }
+}

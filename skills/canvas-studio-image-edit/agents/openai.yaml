@@ -1,0 +1,4 @@
+interface:
+  display_name: "Canvas Studio Image Edit"
+  short_description: "Generate revised images from annotated screenshots"
+  default_prompt: "Use $canvas-studio:canvas-studio-image-edit to generate revised AI images from the Canvas Studio 批注 screenshots I provide and place each result beside its original."

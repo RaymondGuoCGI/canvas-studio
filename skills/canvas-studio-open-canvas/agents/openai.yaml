@@ -1,0 +1,4 @@
+interface:
+  display_name: "Canvas Studio Open Canvas"
+  short_description: "Open the Canvas Studio infinite canvas"
+  default_prompt: "Use $canvas-studio:canvas-studio-open-canvas to open the Canvas Studio infinite canvas."
